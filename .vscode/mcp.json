@@ -1,0 +1,22 @@
+{
+    "inputs": [
+        {
+            "type": "promptString",
+            "id": "notion-token",
+            "description": "Notion internal integration token",
+            "password": true
+        }
+    ],
+    "servers": {
+        "notion": {
+            "type": "stdio",
+            "command": "${workspaceFolder}/.venv/bin/python",
+            "args": [
+                "${workspaceFolder}/tools/notion-mcp/server.py"
+            ],
+            "env": {
+                "NOTION_TOKEN": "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"
+            }
+        }
+    }
+}

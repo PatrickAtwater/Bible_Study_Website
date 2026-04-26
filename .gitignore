@@ -1,0 +1,12 @@
+# Secrets
+secret.txt
+
+# Python virtual environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# OS files
+.DS_Store
